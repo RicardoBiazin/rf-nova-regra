@@ -4,6 +4,9 @@ Formato: [Mantenha um Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versi
 
 ## [Não lançado]
 
+### Removido
+- Saída de compilação do Maven (`upstream/*/target/`, 595 arquivos) que tinha sido versionada por engano e trazia caminhos da máquina de quem compilou. Agora está no `.gitignore`.
+
 ### Alterado
 - `LICENSE` agora é só o texto MIT (o GitHub passa a reconhecer a licença); o aviso sobre o código da Receita foi para `NOTICE.md`.
 

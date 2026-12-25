@@ -9,3 +9,6 @@ web/public/wasm_exec.js
 .env.*
 *.log
 .netlify/
+
+# Saída do Maven (scripts/build-java.ps1 gera de novo)
+upstream/*/target/
