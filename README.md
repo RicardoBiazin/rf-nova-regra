@@ -1,5 +1,7 @@
 # RF Nova Regra
 
+**Página da ferramenta:** https://biazin.com.br/ferramentas/rf-nova-regra/
+
 As três calculadoras da Reforma Tributária do Consumo (LC 214/2025) publicadas pela Receita Federal, reunidas numa tela só, em versão **web** e **desktop**:
 
 | Calculadora | O que faz | Web | Desktop |
